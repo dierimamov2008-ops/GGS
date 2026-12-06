@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Каркас H1: экран после партии</title>
+    <!--
+  КАК ПРАВИТЬ ЭТОТ ФАЙЛ
+
+  1. Скопируй шаблон к себе:  cp materials/wireframes/h1_posle_partii.html src/wireframe.html
+  2. Открой src/wireframe.html в редакторе и в браузере. После каждого сохранения
+     обновляй страницу в браузере (F5).
+  3. Меняй только то, что ниже строки «ТВОЙ КАРКАС». Стили (<style>) не трогай.
+
+  Кирпичики — копируй строку целиком и меняй текст:
+    <div class="box">Блок с текстом</div>
+    <div class="btn">Кнопка</div>
+    <div class="btn main">Главная кнопка</div>
+    <p class="muted">Мелкая подпись</p>
+
+  Пометки:
+    class="... new"   — элемента не было, он появился (жёлтая рамка). Пример: <div class="btn new">Разобрать ошибку</div>
+    class="... gone"  — элемент убран (бледный и зачёркнутый). Ставь его в «Стало», чтобы было видно, что пропало.
+    <span class="mark">1</span> — номер пометки. Под каркасом, в «Что изменилось и зачем», пункт 1 объясняет её.
+
+  Ни картинок, ни ссылок на интернет, ни скриптов — каркас должен открываться у проверяющего без сети.
+-->
+    <style>
+        :root {
+            --line: #8c959f;
+            --soft: #f2f3f5;
+            --text: #1f2328;
+            --muted: #57606a;
+            --new: #fff3b0;
+            --newline: #bf8700;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: sans-serif;
+            color: var(--text);
+            background: #fff;
+            margin: 0;
+            padding: 16px;
+            line-height: 1.35;
+        }
+
+        .stamp {
+            position: fixed;
+            top: 8px;
+            right: 12px;
+            font-size: 12px;
+            border: 1px dashed var(--text);
+            padding: 2px 6px;
+            background: #fff;
+            z-index: 10;
+        }
+
+        h1 {
+            font-size: 20px;
+            margin: 0 0 4px;
+            padding-right: 180px;
+        }
+
+        h2 {
+            font-size: 16px;
+            margin: 20px 0 8px;
+        }
+
+        .check {
+            border-left: 4px solid var(--newline);
+            background: #fff8c5;
+            padding: 8px 10px;
+            margin: 12px 0;
+            font-size: 13px;
+        }
+
+        .legend {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            align-items: center;
+            font-size: 13px;
+            margin: 8px 0 16px;
+        }
+
+        .compare {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        @media (max-width: 1000px) {
+            .compare {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .screen {
+            border: 2px solid var(--line);
+            border-radius: 6px;
+            padding: 10px;
+            min-width: 0;
+        }
+
+        .screen>h2 {
+            margin: 0 0 8px;
+        }
+
+        .bar {
+            border: 1px solid var(--line);
+            padding: 6px 8px;
+            margin-bottom: 10px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 4px 12px;
+            font-size: 13px;
+        }
+
+        .row {
+            display: flex;
+            gap: 10px;
+            align-items: flex-start;
+        }
+
+        .col {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            min-width: 0;
+        }
+
+        .box {
+            border: 1px solid var(--line);
+            background: var(--soft);
+            padding: 8px;
+            font-size: 13px;
+        }
+
+        .board {
+            aspect-ratio: 1;
+            border: 1px solid var(--line);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            font-size: 13px;
+            background: repeating-conic-gradient(#d0d7de 0 25%, #f6f8fa 0 50%) 0 0 / 25% 25%;
+        }
+
+        .board span {
+            background: #fff;
+            padding: 2px 6px;
+            border: 1px solid var(--line);
+        }
+
+        .btn {
+            border: 1px solid var(--text);
+            border-radius: 4px;
+            padding: 6px 10px;
+            text-align: center;
+            font-size: 13px;
+            background: #fff;
+        }
+
+        .btn.main {
+            font-weight: bold;
+            border-width: 2px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 6px;
+        }
+
+        .tile {
+            border: 1px solid var(--line);
+            background: #fff;
+            padding: 10px 4px;
+            text-align: center;
+            font-size: 15px;
+        }
+
+        .tile small {
+            display: block;
+            font-size: 11px;
+            color: var(--muted);
+        }
+
+        .menu {
+            border: 1px solid var(--line);
+            background: #fff;
+            padding: 4px 8px;
+            font-size: 12px;
+        }
+
+        .menu div {
+            padding: 2px 0;
+        }
+
+        .muted {
+            color: var(--muted);
+            font-size: 12px;
+            margin: 0;
+        }
+
+        .new {
+            outline: 3px dashed var(--newline);
+            outline-offset: 1px;
+            background: var(--new);
+        }
+
+        .gone {
+            opacity: .35;
+            text-decoration: line-through;
+        }
+
+        .mark {
+            display: inline-block;
+            min-width: 18px;
+            height: 18px;
+            border-radius: 9px;
+            background: var(--text);
+            color: #fff;
+            font-size: 11px;
+            font-weight: bold;
+            text-align: center;
+            line-height: 18px;
+            margin-right: 4px;
+            text-decoration: none;
+        }
+
+        .fields p {
+            margin: 4px 0 12px;
+        }
+
+        .fields b {
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="stamp">Учебный прототип, не Lichess</div>
+
+    <h1>H1. После поражения — тупик: экран после партии</h1>
+    <p class="muted">Задание 5. Каркас «было / стало». Шаблон: h1_posle_partii.html</p>
+
+    <div class="check">«Было» сверено с живым сайтом и описанием механик Lichess: справа под списком ходов и результатом
+        партии показаны три кнопки — «Реванш», «Новый соперник» и «Анализ партии».</div>
+
+    <div class="legend">
+        <span class="btn new">новый элемент</span>
+        <span class="btn gone">убранный элемент</span>
+        <span><span class="mark">1</span> пометка — объяснение внизу</span>
+    </div>
+
+    <!-- ============================ ТВОЙ КАРКАС ============================ -->
+
+    <div class="compare">
+
+        <section class="screen">
+            <h2>Было</h2>
+            <div class="bar">
+                <b>lichess</b><span>Играть</span><span>Задачи</span><span>Обучение</span><span>Смотреть</span><span>Сообщество</span><span>Инструменты</span><span
+                    style="margin-left:auto">ник_новичка</span></div>
+            <div class="row">
+                <div class="col" style="flex:0.9">
+                    <div class="box">Блиц 3+0 · Рейтинговая<br>Мат · Белые победили</div>
+                    <div class="box">Чат партии<br><span class="muted">сообщений нет</span></div>
+                </div>
+                <div class="col" style="flex:1.6">
+                    <div class="board"><span>Доска: финальная позиция</span></div>
+                </div>
+                <div class="col" style="flex:1">
+                    <div class="box">Соперник 1523 · 1:12</div>
+                    <div class="box">Ходы партии<br>1. e4 e5 2. Bc4 Nc6 3. Qh5 Nf6 4. Qxf7#<br><b>1–0 · Мат · Белые
+                            победили</b></div>
+                    <div class="box">ник_новичка 1500? → 1318? · 2:41</div>
+                    <div class="btn main">Реванш</div>
+                    <div class="btn">Новый соперник</div>
+                    <div class="btn">Анализ партии</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="screen">
+            <h2>Стало</h2>
+            <div class="bar">
+                <b>lichess</b><span>Играть</span><span>Задачи</span><span>Обучение</span><span>Смотреть</span><span>Сообщество</span><span>Инструменты</span><span
+                    style="margin-left:auto">ник_новичка</span></div>
+            <div class="row">
+                <div class="col" style="flex:0.9">
+                    <div class="box">Блиц 3+0 · Рейтинговая<br>Мат · Белые победили</div>
+                    <div class="box">Чат партии<br><span class="muted">сообщений нет</span></div>
+                </div>
+                <div class="col" style="flex:1.6">
+                    <div class="board"><span>Доска: финальная позиция</span></div>
+                </div>
+                <div class="col" style="flex:1">
+                    <div class="box">Соперник 1523 · 1:12</div>
+                    <div class="box">Ходы партии<br>1. e4 e5 2. Bc4 Nc6 3. Qh5 Nf6 4. Qxf7#<br><b>1–0 · Мат · Белые
+                            победили</b></div>
+                    <div class="box">ник_новичка 1500? → 1318? · 2:41</div>
+                    <div class="btn">Реванш</div>
+                    <div class="btn">Новый соперник</div>
+                    <div class="btn">Анализ партии</div>
+
+                    <div class="box new">
+                        <div class="row" style="justify-content:space-between; align-items:center; margin-bottom:6px">
+                            <span><span class="mark">1</span><b>После поражения</b></span>
+                            <span class="muted"><span class="mark">4</span><u>Скрыть</u></span>
+                        </div>
+                        <div class="col">
+                            <div class="btn main new"><span class="mark">2</span>Учись на своих ошибках</div>
+                            <div class="btn new"><span class="mark">3</span>Простые задачи</div>
+                            <div class="btn new"><span class="mark">3</span>Сыграть с компьютером</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <h2>Что изменилось и зачем</h2>
+    <ol>
+        <li><b>Пометка 1 (блок «После поражения»):</b> компактный новый блок под привычными кнопками — появляется только
+            у новичков с предварительным рейтингом <code>?</code> и только после проигранной рейтинговой партии.
+            Привычные кнопки «Реванш», «Новый соперник» и «Анализ партии» остаются на своих местах (у «Реванша» лишь
+            снято жирное выделение после поражения). Проверяет гипотезу H1: если убрать тупик после проигрыша, больше
+            новичков с <code>wins0 = 0</code> вернутся в первую неделю.</li>
+        <li><b>Пометка 2 («Учись на своих ошибках»):</b> прямой запуск уже существующего режима <i>Learn from your
+                mistakes</i> в 1 клик вместо 3 неочевидных шагов («Анализ партии» → «Запросить компьютерный анализ» →
+            «Учись на своих ошибках»). Превращает поражение в один короткий интерактивный разбор (сигнал №9).</li>
+        <li><b>Пометка 3 («Простые задачи» и «Сыграть с компьютером»):</b> быстрые бесплатные для серверов переходы в
+            готовые разделы — лёгкие задачи (<i>Puzzles</i>) и игру со Stockfish уровня 1 без падения рейтинга. Даёт
+            мягкий выход тем, кому разбор партии пока сложен, и попутно закрывает боль H3 (обучение спрятано).</li>
+        <li><b>Пометка 4 («Скрыть»):</b> отключение блока в 1 клик прямо из заголовка с сохранением в настройках
+            аккаунта. Уважает принцип Lichess «Уважение ко времени» и не раздражает опытных игроков, создавших новый
+            аккаунт.</li>
+    </ol>
+
+    <div class="fields">
+        <h2>Три вопроса к каркасу</h2>
+        <p><b>Кто видит изменение?</b> Только зарегистрированные новички (у кого в этой категории ещё предварительный
+            рейтинг со знаком <code>?</code> в Glicko-2, то есть примерно первые 10 партий) и только после поражения.
+            После победы или ничьей, а также для игроков с устоявшимся рейтингом экран не меняется.</p>
+        <p><b>Как от этого отказаться?</b> 1 клик по ссылке «Скрыть» в правом верхнем углу блока — блок исчезает сразу и
+            больше не показывается ни после одной партии (при желании возвращается в настройках профиля). Кроме того, он
+            автоматически пропадает сам, как только исчезает знак <code>?</code> у рейтинга.</p>
+        <p><b>Новые строки текста.</b> Всего 5 коротких строк (без абзацев, поэтому переводчики-волонтёры переведут их
+            за 1–2 недели; часть уже есть в словарях Lichess):
+            <br>1) «После поражения» (новая короткая строка — заголовок);
+            <br>2) «Скрыть» (уже есть в интерфейсе);
+            <br>3) «Учись на своих ошибках» (уже есть в Lichess — <i>Learn from your mistakes</i>);
+            <br>4) «Простые задачи» (новая короткая кнопка);
+            <br>5) «Сыграть с компьютером» (уже есть в Lichess — <i>Play against computer</i>).
+        </p>
+    </div>
+
+</body>
+
+</html>
