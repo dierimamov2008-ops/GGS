@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><title>dau</title>
+<style>
+body { font-family: sans-serif; margin: 24px; color: #1f2328; }
+svg text { font-size: 11px; fill: #57606a; }
+.grid { stroke: #d0d7de; stroke-width: 1; }
+code { background: #f6f8fa; padding: 2px 4px; }
+</style></head><body>
+<h2>dau</h2>
+<p><code>SELECT date, COUNT(DISTINCT user_id) AS dau FROM act GROUP BY date ORDER BY date</code></p>
+<p><span style="color:#1f6feb">■ dau</span></p>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 380" width="100%">
+<line x1="60" x2="940" y1="310.0" y2="310.0" class="grid"/>
+<text x="54" y="314.0" text-anchor="end">0</text>
+<line x1="60" x2="940" y1="237.5" y2="237.5" class="grid"/>
+<text x="54" y="241.5" text-anchor="end">975</text>
+<line x1="60" x2="940" y1="165.0" y2="165.0" class="grid"/>
+<text x="54" y="169.0" text-anchor="end">1950</text>
+<line x1="60" x2="940" y1="92.5" y2="92.5" class="grid"/>
+<text x="54" y="96.5" text-anchor="end">2926</text>
+<line x1="60" x2="940" y1="20.0" y2="20.0" class="grid"/>
+<text x="54" y="24.0" text-anchor="end">3901</text>
+<text x="60.0" y="324" text-anchor="end" transform="rotate(-45 60.0 324)">2026-07-01</text>
+<text x="119.3" y="324" text-anchor="end" transform="rotate(-45 119.3 324)">2026-07-07</text>
+<text x="178.7" y="324" text-anchor="end" transform="rotate(-45 178.7 324)">2026-07-13</text>
+<text x="238.0" y="324" text-anchor="end" transform="rotate(-45 238.0 324)">2026-07-19</text>
+<text x="297.3" y="324" text-anchor="end" transform="rotate(-45 297.3 324)">2026-07-25</text>
+<text x="356.6" y="324" text-anchor="end" transform="rotate(-45 356.6 324)">2026-07-31</text>
+<text x="416.0" y="324" text-anchor="end" transform="rotate(-45 416.0 324)">2026-08-06</text>
+<text x="475.3" y="324" text-anchor="end" transform="rotate(-45 475.3 324)">2026-08-12</text>
+<text x="534.6" y="324" text-anchor="end" transform="rotate(-45 534.6 324)">2026-08-18</text>
+<text x="593.9" y="324" text-anchor="end" transform="rotate(-45 593.9 324)">2026-08-24</text>
+<text x="653.3" y="324" text-anchor="end" transform="rotate(-45 653.3 324)">2026-08-30</text>
+<text x="712.6" y="324" text-anchor="end" transform="rotate(-45 712.6 324)">2026-09-05</text>
+<text x="771.9" y="324" text-anchor="end" transform="rotate(-45 771.9 324)">2026-09-11</text>
+<text x="831.2" y="324" text-anchor="end" transform="rotate(-45 831.2 324)">2026-09-17</text>
+<text x="890.6" y="324" text-anchor="end" transform="rotate(-45 890.6 324)">2026-09-23</text>
+<text x="940.0" y="324" text-anchor="end" transform="rotate(-45 940.0 324)">2026-09-28</text>
+<polyline points="60.0,227.6 69.9,222.7 79.8,219.8 89.7,208.5 99.6,200.9 109.4,214.3 119.3,206.1 129.2,207.2 139.1,204.9 149.0,202.9 158.9,185.6 168.8,185.7 178.7,196.0 188.5,193.1 198.4,191.9 208.3,190.6 218.2,185.7 228.1,171.0 238.0,173.7 247.9,184.2 257.8,182.6 267.6,181.3 277.5,181.9 287.4,178.0 297.3,165.5 307.2,160.9 317.1,174.0 327.0,173.5 336.9,172.2 346.7,170.8 356.6,169.0 366.5,156.9 376.4,152.5 386.3,169.8 396.2,164.7 406.1,158.6 416.0,166.2 425.8,55.1 435.7,20.0 445.6,27.2 455.5,76.7 465.4,88.8 475.3,87.3 485.2,101.4 495.1,113.2 504.9,83.3 514.8,98.1 524.7,121.5 534.6,126.0 544.5,240.5 554.4,121.0 564.3,132.0 574.2,107.3 584.0,109.7 593.9,128.2 603.8,132.8 613.7,131.6 623.6,127.7 633.5,87.1 643.4,61.7 653.3,74.0 663.1,94.3 673.0,103.6 682.9,107.8 692.8,113.4 702.7,112.6 712.6,93.4 722.5,91.1 732.4,115.6 742.2,118.8 752.1,117.0 762.0,121.9 771.9,123.1 781.8,95.5 791.7,99.8 801.6,111.4 811.5,117.0 821.3,120.1 831.2,120.3 841.1,118.4 851.0,96.0 860.9,93.7 870.8,116.6 880.7,123.4 890.6,113.2 900.4,110.9 910.3,114.9 920.2,93.4 930.1,91.4 940.0,112.2" fill="none" stroke="#1f6feb" stroke-width="2"/>
+<circle cx="60.0" cy="227.6" r="3" fill="#1f6feb"><title>2026-07-01: dau = 1109</title></circle>
+<circle cx="69.9" cy="222.7" r="3" fill="#1f6feb"><title>2026-07-02: dau = 1174</title></circle>
+<circle cx="79.8" cy="219.8" r="3" fill="#1f6feb"><title>2026-07-03: dau = 1214</title></circle>
+<circle cx="89.7" cy="208.5" r="3" fill="#1f6feb"><title>2026-07-04: dau = 1365</title></circle>
+<circle cx="99.6" cy="200.9" r="3" fill="#1f6feb"><title>2026-07-05: dau = 1468</title></circle>
+<circle cx="109.4" cy="214.3" r="3" fill="#1f6feb"><title>2026-07-06: dau = 1288</title></circle>
+<circle cx="119.3" cy="206.1" r="3" fill="#1f6feb"><title>2026-07-07: dau = 1398</title></circle>
+<circle cx="129.2" cy="207.2" r="3" fill="#1f6feb"><title>2026-07-08: dau = 1383</title></circle>
+<circle cx="139.1" cy="204.9" r="3" fill="#1f6feb"><title>2026-07-09: dau = 1414</title></circle>
+<circle cx="149.0" cy="202.9" r="3" fill="#1f6feb"><title>2026-07-10: dau = 1441</title></circle>
+<circle cx="158.9" cy="185.6" r="3" fill="#1f6feb"><title>2026-07-11: dau = 1673</title></circle>
+<circle cx="168.8" cy="185.7" r="3" fill="#1f6feb"><title>2026-07-12: dau = 1672</title></circle>
+<circle cx="178.7" cy="196.0" r="3" fill="#1f6feb"><title>2026-07-13: dau = 1533</title></circle>
+<circle cx="188.5" cy="193.1" r="3" fill="#1f6feb"><title>2026-07-14: dau = 1572</title></circle>
+<circle cx="198.4" cy="191.9" r="3" fill="#1f6feb"><title>2026-07-15: dau = 1589</title></circle>
+<circle cx="208.3" cy="190.6" r="3" fill="#1f6feb"><title>2026-07-16: dau = 1606</title></circle>
+<circle cx="218.2" cy="185.7" r="3" fill="#1f6feb"><title>2026-07-17: dau = 1672</title></circle>
+<circle cx="228.1" cy="171.0" r="3" fill="#1f6feb"><title>2026-07-18: dau = 1870</title></circle>
+<circle cx="238.0" cy="173.7" r="3" fill="#1f6feb"><title>2026-07-19: dau = 1833</title></circle>
+<circle cx="247.9" cy="184.2" r="3" fill="#1f6feb"><title>2026-07-20: dau = 1692</title></circle>
+<circle cx="257.8" cy="182.6" r="3" fill="#1f6feb"><title>2026-07-21: dau = 1714</title></circle>
+<circle cx="267.6" cy="181.3" r="3" fill="#1f6feb"><title>2026-07-22: dau = 1731</title></circle>
+<circle cx="277.5" cy="181.9" r="3" fill="#1f6feb"><title>2026-07-23: dau = 1723</title></circle>
+<circle cx="287.4" cy="178.0" r="3" fill="#1f6feb"><title>2026-07-24: dau = 1775</title></circle>
+<circle cx="297.3" cy="165.5" r="3" fill="#1f6feb"><title>2026-07-25: dau = 1944</title></circle>
+<circle cx="307.2" cy="160.9" r="3" fill="#1f6feb"><title>2026-07-26: dau = 2005</title></circle>
+<circle cx="317.1" cy="174.0" r="3" fill="#1f6feb"><title>2026-07-27: dau = 1830</title></circle>
+<circle cx="327.0" cy="173.5" r="3" fill="#1f6feb"><title>2026-07-28: dau = 1836</title></circle>
+<circle cx="336.9" cy="172.2" r="3" fill="#1f6feb"><title>2026-07-29: dau = 1854</title></circle>
+<circle cx="346.7" cy="170.8" r="3" fill="#1f6feb"><title>2026-07-30: dau = 1873</title></circle>
+<circle cx="356.6" cy="169.0" r="3" fill="#1f6feb"><title>2026-07-31: dau = 1897</title></circle>
+<circle cx="366.5" cy="156.9" r="3" fill="#1f6feb"><title>2026-08-01: dau = 2060</title></circle>
+<circle cx="376.4" cy="152.5" r="3" fill="#1f6feb"><title>2026-08-02: dau = 2118</title></circle>
+<circle cx="386.3" cy="169.8" r="3" fill="#1f6feb"><title>2026-08-03: dau = 1886</title></circle>
+<circle cx="396.2" cy="164.7" r="3" fill="#1f6feb"><title>2026-08-04: dau = 1955</title></circle>
+<circle cx="406.1" cy="158.6" r="3" fill="#1f6feb"><title>2026-08-05: dau = 2036</title></circle>
+<circle cx="416.0" cy="166.2" r="3" fill="#1f6feb"><title>2026-08-06: dau = 1934</title></circle>
+<circle cx="425.8" cy="55.1" r="3" fill="#1f6feb"><title>2026-08-07: dau = 3429</title></circle>
+<circle cx="435.7" cy="20.0" r="3" fill="#1f6feb"><title>2026-08-08: dau = 3901</title></circle>
+<circle cx="445.6" cy="27.2" r="3" fill="#1f6feb"><title>2026-08-09: dau = 3804</title></circle>
+<circle cx="455.5" cy="76.7" r="3" fill="#1f6feb"><title>2026-08-10: dau = 3138</title></circle>
+<circle cx="465.4" cy="88.8" r="3" fill="#1f6feb"><title>2026-08-11: dau = 2975</title></circle>
+<circle cx="475.3" cy="87.3" r="3" fill="#1f6feb"><title>2026-08-12: dau = 2996</title></circle>
+<circle cx="485.2" cy="101.4" r="3" fill="#1f6feb"><title>2026-08-13: dau = 2806</title></circle>
+<circle cx="495.1" cy="113.2" r="3" fill="#1f6feb"><title>2026-08-14: dau = 2647</title></circle>
+<circle cx="504.9" cy="83.3" r="3" fill="#1f6feb"><title>2026-08-15: dau = 3050</title></circle>
+<circle cx="514.8" cy="98.1" r="3" fill="#1f6feb"><title>2026-08-16: dau = 2850</title></circle>
+<circle cx="524.7" cy="121.5" r="3" fill="#1f6feb"><title>2026-08-17: dau = 2535</title></circle>
+<circle cx="534.6" cy="126.0" r="3" fill="#1f6feb"><title>2026-08-18: dau = 2475</title></circle>
+<circle cx="544.5" cy="240.5" r="3" fill="#1f6feb"><title>2026-08-19: dau = 935</title></circle>
+<circle cx="554.4" cy="121.0" r="3" fill="#1f6feb"><title>2026-08-20: dau = 2542</title></circle>
+<circle cx="564.3" cy="132.0" r="3" fill="#1f6feb"><title>2026-08-21: dau = 2394</title></circle>
+<circle cx="574.2" cy="107.3" r="3" fill="#1f6feb"><title>2026-08-22: dau = 2727</title></circle>
+<circle cx="584.0" cy="109.7" r="3" fill="#1f6feb"><title>2026-08-23: dau = 2695</title></circle>
+<circle cx="593.9" cy="128.2" r="3" fill="#1f6feb"><title>2026-08-24: dau = 2446</title></circle>
+<circle cx="603.8" cy="132.8" r="3" fill="#1f6feb"><title>2026-08-25: dau = 2384</title></circle>
+<circle cx="613.7" cy="131.6" r="3" fill="#1f6feb"><title>2026-08-26: dau = 2400</title></circle>
+<circle cx="623.6" cy="127.7" r="3" fill="#1f6feb"><title>2026-08-27: dau = 2452</title></circle>
+<circle cx="633.5" cy="87.1" r="3" fill="#1f6feb"><title>2026-08-28: dau = 2998</title></circle>
+<circle cx="643.4" cy="61.7" r="3" fill="#1f6feb"><title>2026-08-29: dau = 3340</title></circle>
+<circle cx="653.3" cy="74.0" r="3" fill="#1f6feb"><title>2026-08-30: dau = 3174</title></circle>
+<circle cx="663.1" cy="94.3" r="3" fill="#1f6feb"><title>2026-08-31: dau = 2902</title></circle>
+<circle cx="673.0" cy="103.6" r="3" fill="#1f6feb"><title>2026-09-01: dau = 2776</title></circle>
+<circle cx="682.9" cy="107.8" r="3" fill="#1f6feb"><title>2026-09-02: dau = 2720</title></circle>
+<circle cx="692.8" cy="113.4" r="3" fill="#1f6feb"><title>2026-09-03: dau = 2645</title></circle>
+<circle cx="702.7" cy="112.6" r="3" fill="#1f6feb"><title>2026-09-04: dau = 2656</title></circle>
+<circle cx="712.6" cy="93.4" r="3" fill="#1f6feb"><title>2026-09-05: dau = 2914</title></circle>
+<circle cx="722.5" cy="91.1" r="3" fill="#1f6feb"><title>2026-09-06: dau = 2944</title></circle>
+<circle cx="732.4" cy="115.6" r="3" fill="#1f6feb"><title>2026-09-07: dau = 2615</title></circle>
+<circle cx="742.2" cy="118.8" r="3" fill="#1f6feb"><title>2026-09-08: dau = 2572</title></circle>
+<circle cx="752.1" cy="117.0" r="3" fill="#1f6feb"><title>2026-09-09: dau = 2596</title></circle>
+<circle cx="762.0" cy="121.9" r="3" fill="#1f6feb"><title>2026-09-10: dau = 2530</title></circle>
+<circle cx="771.9" cy="123.1" r="3" fill="#1f6feb"><title>2026-09-11: dau = 2514</title></circle>
+<circle cx="781.8" cy="95.5" r="3" fill="#1f6feb"><title>2026-09-12: dau = 2885</title></circle>
+<circle cx="791.7" cy="99.8" r="3" fill="#1f6feb"><title>2026-09-13: dau = 2827</title></circle>
+<circle cx="801.6" cy="111.4" r="3" fill="#1f6feb"><title>2026-09-14: dau = 2671</title></circle>
+<circle cx="811.5" cy="117.0" r="3" fill="#1f6feb"><title>2026-09-15: dau = 2596</title></circle>
+<circle cx="821.3" cy="120.1" r="3" fill="#1f6feb"><title>2026-09-16: dau = 2554</title></circle>
+<circle cx="831.2" cy="120.3" r="3" fill="#1f6feb"><title>2026-09-17: dau = 2552</title></circle>
+<circle cx="841.1" cy="118.4" r="3" fill="#1f6feb"><title>2026-09-18: dau = 2577</title></circle>
+<circle cx="851.0" cy="96.0" r="3" fill="#1f6feb"><title>2026-09-19: dau = 2879</title></circle>
+<circle cx="860.9" cy="93.7" r="3" fill="#1f6feb"><title>2026-09-20: dau = 2910</title></circle>
+<circle cx="870.8" cy="116.6" r="3" fill="#1f6feb"><title>2026-09-21: dau = 2601</title></circle>
+<circle cx="880.7" cy="123.4" r="3" fill="#1f6feb"><title>2026-09-22: dau = 2510</title></circle>
+<circle cx="890.6" cy="113.2" r="3" fill="#1f6feb"><title>2026-09-23: dau = 2647</title></circle>
+<circle cx="900.4" cy="110.9" r="3" fill="#1f6feb"><title>2026-09-24: dau = 2678</title></circle>
+<circle cx="910.3" cy="114.9" r="3" fill="#1f6feb"><title>2026-09-25: dau = 2624</title></circle>
+<circle cx="920.2" cy="93.4" r="3" fill="#1f6feb"><title>2026-09-26: dau = 2914</title></circle>
+<circle cx="930.1" cy="91.4" r="3" fill="#1f6feb"><title>2026-09-27: dau = 2940</title></circle>
+<circle cx="940.0" cy="112.2" r="3" fill="#1f6feb"><title>2026-09-28: dau = 2661</title></circle>
+</svg>
+</body></html>
